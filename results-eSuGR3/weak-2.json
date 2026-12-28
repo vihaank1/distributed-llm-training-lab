@@ -1,0 +1,13 @@
+{
+  "world": 2,
+  "batch_per_gpu": 16,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.8.0+cu129",
+  "cuda": "12.9",
+  "warmup": 5,
+  "measured_steps": 20,
+  "global_tokens_per_step": 4096,
+  "tokens_per_sec": 138610.03445919164,
+  "ms_per_step": 29.550530132837594,
+  "peak_MiB": 119.2890625
+}
