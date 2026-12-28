@@ -1,0 +1,30 @@
+{
+  "mode": "check",
+  "device": "cpu",
+  "phase1_revision": "09e9edcc34dfe773c3075bfa00ffae2d64cb3571",
+  "harness_sha256": "0e0c6c1bb0a537f2eee96faaff96071e940a0baa8681c689ded6d078f16a9991",
+  "torch": "2.13.0",
+  "python": "3.12.7",
+  "cuda_build": null,
+  "hardware": "arm64",
+  "config": {
+    "vocab_size": 94,
+    "block_size": 128,
+    "embedding_size": 128,
+    "num_heads": 4,
+    "num_layers": 4,
+    "dropout": 0.0
+  },
+  "batch": 16,
+  "seed": 42,
+  "dtype": "float32",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "tokens_per_update": 2048,
+  "parameters": 832350,
+  "check": "PASS",
+  "initial_loss": 4.6513824462890625,
+  "final_loss": 2.447721242904663,
+  "updates": 20
+}

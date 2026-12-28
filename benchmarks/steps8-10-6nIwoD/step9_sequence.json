@@ -1,0 +1,13 @@
+{
+  "check": "PASS",
+  "mode": "sequence",
+  "workers": 2,
+  "device": "cpu",
+  "transport": "local_pipes",
+  "microbatches": 4,
+  "stages": {
+    "max_output_error": 0.0,
+    "max_input_grad_error": 0.0,
+    "max_parameter_grad_error": 1.7763568394002505e-14
+  }
+}

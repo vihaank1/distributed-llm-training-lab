@@ -1,0 +1,13 @@
+{
+  "check": "PASS",
+  "mode": "tensor",
+  "workers": 2,
+  "device": "cpu",
+  "transport": "local_pipes",
+  "microbatches": 4,
+  "stages": {
+    "max_output_error": 1.4432899320127035e-15,
+    "max_input_grad_error": 1.5543122344752192e-15,
+    "max_parameter_grad_error": 0.0
+  }
+}

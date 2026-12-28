@@ -1,0 +1,15 @@
+{
+  "mode": "cpu-check",
+  "gradient_check": "PASS",
+  "max_abs_grad_error": 0.0,
+  "device": "cpu",
+  "checkpoint": true,
+  "torch": "2.13.0",
+  "world_size": 1,
+  "batch_per_rank": 8,
+  "sequence_length": 128,
+  "global_parameters": 832350,
+  "rank0_parameter_elements": 832350,
+  "dtype": "float32",
+  "global_tokens_per_step": 1024
+}

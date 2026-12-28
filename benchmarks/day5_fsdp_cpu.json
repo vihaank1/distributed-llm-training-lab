@@ -1,0 +1,15 @@
+{
+  "mode": "fsdp",
+  "gradient_check": "PASS",
+  "max_abs_grad_error": 1.4435499906539917e-08,
+  "device": "cpu",
+  "checkpoint": false,
+  "torch": "2.13.0",
+  "world_size": 2,
+  "batch_per_rank": 8,
+  "sequence_length": 128,
+  "global_parameters": 832350,
+  "rank0_parameter_elements": 416175,
+  "dtype": "float32",
+  "global_tokens_per_step": 2048
+}

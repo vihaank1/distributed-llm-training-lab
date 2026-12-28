@@ -1,0 +1,26 @@
+{
+  "check": "PASS",
+  "mode": "pipeline",
+  "workers": 2,
+  "device": "cpu",
+  "transport": "local_pipes",
+  "microbatches": 4,
+  "stages": [
+    {
+      "rank": 0,
+      "grad_error": 6.5052130349130266e-18,
+      "weight_error": 2.2398749521812533e-14,
+      "output_error": null,
+      "seconds": 0.19832337507978082,
+      "outside_compute_fraction": 0.08968012757944155
+    },
+    {
+      "rank": 1,
+      "grad_error": 4.163336342344337e-17,
+      "weight_error": 2.7221280785028057e-14,
+      "output_error": 0.0,
+      "seconds": 0.21577479084953666,
+      "outside_compute_fraction": 0.848706079198622
+    }
+  ]
+}
